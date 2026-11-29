@@ -1,4 +1,8 @@
 # PROMPTX — PromptGuard AI Prompt Optimization & Security Platform
+## 🌐 Live Demo
+**[Open PromptX →](https://promptx.onrender.com)**
+
+> Hosted on Render's free plan. If it has been idle, the first load can take about a minute to wake up.
 
 **PromptX** is the interactive AI chatbot and security workbench for **PromptGuard**. It scans user prompts locally for prompt injection, jailbreak attempts, system-prompt extraction, leaked API keys/secrets, PII, code injection, and obfuscated payloads — redacting sensitive data before optimizing or hardening prompts via the **Google Gemini API**.
 
