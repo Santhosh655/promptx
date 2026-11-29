@@ -1,6 +1,6 @@
 # PROMPTX — PromptGuard AI Prompt Optimization & Security Platform
 ## 🌐 Live Demo
-**[Open PromptX →](https://promptx.onrender.com)**
+**[Open PromptX →](https://promptx-rqvs.onrender.com)**
 
 > Hosted on Render's free plan. If it has been idle, the first load can take about a minute to wake up.
 
