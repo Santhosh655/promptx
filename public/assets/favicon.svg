@@ -1,0 +1,27 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="PromptX favicon">
+  <defs>
+    <linearGradient id="px-fa" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#818CF8"/>
+      <stop offset=".5" stop-color="#4F46E5"/>
+      <stop offset="1" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="px-fb" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".3"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="px-fx" x1="42" y1="23" x2="22" y2="43" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <!-- outer shield -->
+  <path d="M32 2.5 58 13.5v21c0 14-11 23.5-26 27.5C17 58 6 48.5 6 34.5v-21z" fill="url(#px-fa)" stroke="#818CF8" stroke-opacity=".55" stroke-width="1"/>
+  <!-- glass highlight -->
+  <path d="M32 2.5 58 13.5v10C46 27 18 27 6 23.5v-10z" fill="url(#px-fb)"/>
+  <!-- inner black plate -->
+  <path d="M32 9 52 17.5v17c0 10.5-8.5 18-20 21.5C20.5 52.5 12 45 12 34.5v-17z" fill="#0A0A0B"/>
+  <!-- X strokes -->
+  <path d="M22 23 42 43" stroke="#fff" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <path d="M42 23 22 43" stroke="url(#px-fx)" stroke-width="6" stroke-linecap="round" fill="none"/>
+  <circle cx="32" cy="33" r="2.2" fill="#fff"/>
+</svg>
